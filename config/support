@@ -1,12 +1,29 @@
-ECG Medialib - Support
+ECG Mediathek - Support
 
 What information do we collect:
-We collect your First and Lastname and the Mobile Device Version you are using. 
+We store your first and last name, the model of your device, the date of your registration, your last activity and the groups assigned to your device.
+The following functions are optional. The app only uses them after you agreed (version 4.1.0 and newer):
+- Online status
+- Backup of your favorites
+- Backup of your settings
+- Listening statistics (stored anonymously)
+You can change your choice at any time in the settings of the app under "Privacy & backup".
+
+How can I see the information you have collected:
+Open "Privacy & backup" and then "My stored data" in the settings of the app (version 4.1.0 and newer). There you can also export a copy. In older versions, please contact support.
 
 How can I delete information you have collected:
-You can delete your account in the settings of the app. Just selectz "Remove Registration" and confirm the dialog. All information will be deleted.
+Choose "Remove registration" in the settings of the app (in version 4.1.0 and newer under "Connection") and confirm the dialog. The data of your device is deleted on the server and on the device, including your backups and download links.
+Please make sure that you are connected to the internet. Without connection only the data on your device is deleted. In this case, or if you no longer have the device, please contact support.
 
-More Information you can see in the privacy policy of the app.
+How do I get my favorites to a new device (version 4.1.0 and newer):
+Turn on "Back up favorites on server" under "Privacy & backup" on your old device. Then register the new device and ask the administrator to transfer the data of the old device.
 
-If you have questions contact support:
+How can I delete a download link I shared:
+Open "My active links" in the settings of the app and delete the link. It becomes invalid immediately.
+
+More information can be found in the privacy policy, which you can open in the settings of the app.
+
+If you have questions or problems, contact support:
 By email: ecg.mahndorf.tontechnik[at]gmail.com
+or in the settings of the app with "Send feedback/Report problem".
