@@ -95,7 +95,7 @@ jobs:
           files: ecgm-${{ github.ref_name }}.aab
 
   build-ios:
-    runs-on: macos-latest
+    runs-on: xcode-27
     needs: [prepare]
     steps:
       - uses: actions/checkout@v7
@@ -106,6 +106,10 @@ jobs:
         with:
           channel: 'stable'
           flutter-version: '3.47.9'
+      - name: Show Xcode and iOS SDK version
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
       - name: Install the Apple certificate and provisioning profile
         env:
           P12_BASE64: ${{ secrets.P12_BASE64 }}
